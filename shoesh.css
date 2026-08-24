@@ -1,0 +1,528 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
+  background-color: #0e0d0d;
+
+  padding: 15px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: rgb(224, 218, 218);
+  font-size: 16px;
+
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: orange;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  color: white;
+}
+
+.right-section a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.right-section a:hover {
+  color: orange;
+}
+
+/* =========================
+   TABS
+========================= */
+
+.tabs {
+  display: flex;
+  justify-content: center;
+
+  background-color: #e0dede;
+
+  padding: 15px 0;
+
+  margin-top: 60px;
+}
+
+.tab {
+  background: none;
+  border: none;
+
+  color: rgb(98, 90, 90);
+
+  font-size: 16px;
+
+  margin: 0 20px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s,
+    border-bottom 0.3s;
+}
+
+.tab:hover {
+  color: #ff9800;
+}
+
+.tab.active {
+  border-bottom: 2px solid #ff9800;
+  color: #ff9800;
+}
+
+/* =========================
+   MAIN PRODUCT
+========================= */
+
+.shoesh-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 40px;
+
+  padding: 40px;
+
+  background-color: #052f4d;
+}
+
+.product-image img {
+  width: 400px;
+  max-width: 100%;
+
+  display: block;
+}
+
+.product-info {
+  max-width: 500px;
+
+  color: white;
+}
+
+.product-info h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.product-info p {
+  font-size: 16px;
+  line-height: 1.6;
+
+  margin-bottom: 20px;
+}
+
+.product-info button {
+  background-color: #3a00e6;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 25px;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s ease;
+}
+
+.product-info button:hover {
+  background-color: #c69a83;
+
+  transform: scale(1.05);
+}
+
+/* =========================
+   OTHER SHOES
+========================= */
+
+.product-section {
+  padding: 40px 20px;
+}
+
+.product-section h1 {
+  text-align: center;
+
+  font-size: 28px;
+
+  margin-bottom: 10px;
+}
+
+.product-section > p {
+  text-align: center;
+
+  font-size: 16px;
+
+  color: #555;
+
+  margin-bottom: 30px;
+}
+
+.product-container {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+}
+
+.product-box {
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background-color: #fff;
+
+  padding: 20px;
+
+  border-radius: 8px;
+
+  width: 220px;
+
+  min-height: 350px;
+
+  text-align: center;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.product-box:hover {
+  transform: scale(1.05);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.product-box img {
+  width: 100%;
+
+  height: 200px;
+
+  object-fit: contain;
+
+  border-radius: 8px;
+
+  margin-bottom: 15px;
+}
+
+.product-box h3 {
+  font-size: 18px;
+
+  margin-bottom: 10px;
+}
+
+.product-box h3:hover {
+  color: #ff9800;
+}
+
+.product-box p {
+  font-size: 15px;
+
+  color: #555;
+
+  margin-bottom: 5px;
+}
+
+.product-box p:hover {
+  color: #3a00e6;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background-color: #000;
+
+  color: #fff;
+
+  padding: 30px 20px;
+
+  margin-top: 40px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  text-align: center;
+}
+
+footer h3 {
+  font-size: 20px;
+}
+
+footer p {
+  font-size: 12px;
+
+  color: #777;
+
+  margin-top: 5px;
+}
+
+footer a {
+  color: #ccc;
+
+  margin: 0 5px;
+
+  text-decoration: none;
+
+  font-size: 14px;
+}
+
+footer a:hover {
+  color: #f1c40f;
+}
+
+.footer-links,
+.social-icons {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.copyright {
+  font-size: 12px;
+
+  color: #777;
+
+  margin-top: 10px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  nav {
+    padding: 12px 15px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links li a {
+    font-size: 14px;
+  }
+
+  .right-section {
+    gap: 10px;
+  }
+
+  .shoesh-section {
+    padding: 30px;
+  }
+
+  .product-image img {
+    width: 350px;
+  }
+
+  .product-info {
+    max-width: 400px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  nav {
+    position: fixed;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 10px;
+
+    gap: 10px;
+  }
+
+  .logo {
+    margin-bottom: 5px;
+
+    text-align: center;
+  }
+
+  /* HIDE NAV LINKS ON MOBILE */
+
+  .nav-links {
+    display: none;
+  }
+
+  .right-section {
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 5px;
+  }
+
+  .right-section a {
+    font-size: 14px;
+  }
+
+  .tabs {
+    margin-top: 100px;
+
+    padding: 12px 0;
+  }
+
+  .tab {
+    margin: 0 10px;
+
+    font-size: 14px;
+  }
+
+  .shoesh-section {
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    gap: 25px;
+  }
+
+  .product-image img {
+    width: 300px;
+
+    max-width: 100%;
+  }
+
+  .product-info {
+    margin-left: 0;
+
+    max-width: 100%;
+  }
+
+  .product-info h2 {
+    font-size: 24px;
+  }
+
+  .product-info p {
+    font-size: 14px;
+  }
+
+  .product-container {
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 25px;
+  }
+
+  .product-box {
+    width: 280px;
+
+    max-width: 100%;
+  }
+
+  footer {
+    padding: 25px 15px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .tabs {
+    margin-top: 100px;
+  }
+
+  .tab {
+    margin: 0 6px;
+
+    font-size: 13px;
+  }
+
+  .product-image img {
+    width: 250px;
+  }
+
+  .product-info h2 {
+    font-size: 21px;
+  }
+
+  .product-info button {
+    padding: 10px 20px;
+
+    font-size: 14px;
+  }
+
+  .product-box {
+    width: 250px;
+  }
+}
